@@ -97,7 +97,7 @@ footer{padding:1.5rem 0 2.5rem;color:var(--mute);font-size:.9rem}
 <p>A concert, an event or everyday pants? I’ll help you design them, make them and ship them to you. También hablo español y português.</p>
 <div class="f">
 <label>Concert, event or everyday<input id="c" placeholder="Rawayana concert, a birthday, everyday wear..."></label>
-<label>Date and city (if there is one)<input id="d" placeholder="March 14, Miami"></label>
+<label>Zip code and city<input id="d" placeholder="33101, Miami"></label>
 <label>Your idea (colors, flag, fringe, sequins)<textarea id="i" rows="3"></textarea></label>
 <label>Your size<input id="s" placeholder="S, M, L or measurements"></label>
 <button class="btn" type="button" id="go">Send my idea by WhatsApp</button>
@@ -110,7 +110,7 @@ footer{padding:1.5rem 0 2.5rem;color:var(--mute);font-size:.9rem}
 <script>
 document.getElementById('go').addEventListener('click',function(){
 var v=function(i){return document.getElementById(i).value.trim()};
-var body='Concert: '+v('c')+'\nDate and city: '+v('d')+'\nMy idea: '+v('i')+'\nSize: '+v('s');
+var body='Concert: '+v('c')+'\nZip code and city: '+v('d')+'\nMy idea: '+v('i')+'\nSize: '+v('s');
 window.location.href='https://wa.me/19547169063?text='+encodeURIComponent('Hi! I’d like custom pants.\n'+body);
 });
 </script>
